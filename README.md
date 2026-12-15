@@ -24,7 +24,7 @@ Java와 Spring Boot로 팀 프로젝트의 백엔드를 맡아왔고, AI·IoT와
 
 | 프로젝트 | 설명 | 역할 |
 |---|---|---|
-| [Savecar](https://github.com/AnJooHyung/AI-IoT-Savecar) | ECU 데이터를 AI로 분석하고 GPT로 점검 가이드를 만드는 차량 예측정비 시스템 (캡스톤) | Backend |
+| [Savecar](https://github.com/AnJooHyung/AI-IoT-Savecar) | ECU 데이터를 AI로 분석하고 GPT로 점검 가이드를 만드는 차량 예측정비 시스템 | Backend |
 | [AI 마음코치](https://github.com/AnJooHyung/AI_HeartQuiz) | AI가 질문을 만들고 두 사람의 답변으로 감정 리포트를 보여주는 관계 소통 서비스 | Backend |
 | [스마트 클래스](https://github.com/AnJooHyung/Smart-Class-System) | 얼굴 인식으로 대리 출석을 막고 수업 집중도를 분석하는 AIoT 시스템 (개발자 챌린지 우수상) | Backend |
 
